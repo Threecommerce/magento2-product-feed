@@ -5,6 +5,18 @@ Tutte le modifiche rilevanti a questo modulo sono documentate in questo file.
 Il formato è basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/)
 e questo progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 
+## [1.2.0] - 2026-12-15
+
+### Added
+- Opzione admin «Escludi le categorie (ID)»: i prodotti assegnati a queste categorie o alle loro sottocategorie
+  non entrano nel feed (es. una categoria interna di prodotti in revisione).
+
+## [1.1.1] - 2026-12-04
+
+### Fixed
+- `g:product_type` usa solo categorie attive della radice della store view: le categorie disabilitate (o sotto una
+  categoria disabilitata) e quelle di altri alberi non compaiono più nel feed.
+
 ## [1.1.0] - 2026-11-08
 
 ### Added
