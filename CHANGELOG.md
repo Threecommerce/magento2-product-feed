@@ -5,6 +5,20 @@ Tutte le modifiche rilevanti a questo modulo sono documentate in questo file.
 Il formato è basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/)
 e questo progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 
+## [1.3.0] - 2026-12-16
+
+### Added
+- **Recensioni dei clienti Google**: invito al sondaggio (survey opt-in) sulla pagina di conferma ordine, sia del checkout
+  Magento sia del One Step Checkout, in JavaScript puro (Luma, Breeze, Hyvä) e con nonce CSP. Opzioni: ID Merchant
+  Center, giorni lavorativi di consegna stimata, posizione dell'invito. I GTIN dei prodotti arrivano dall'attributo GTIN
+  del feed. Spento di default.
+
+## [1.2.0] - 2026-12-15
+
+### Added
+- Opzione admin «Escludi le categorie (ID)»: i prodotti assegnati a queste categorie o alle loro sottocategorie
+  non entrano nel feed (es. una categoria interna di prodotti in revisione).
+
 ## [1.1.1] - 2026-12-04
 
 ### Fixed
